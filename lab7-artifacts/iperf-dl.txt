@@ -1,0 +1,42 @@
+DL start at t=16.9s (12:04:38)
+Connecting to host 192.168.70.135, port 5201
+Reverse mode, remote host 192.168.70.135 is sending
+[  5] local 10.0.0.2 port 46195 connected to 192.168.70.135 port 5201
+[ ID] Interval           Transfer     Bitrate
+[  5]   0.00-1.40   sec  14.1 KBytes  82.8 Kbits/sec                  
+[  5]   1.40-2.06   sec  22.6 KBytes   278 Kbits/sec                  
+[  5]   2.06-3.02   sec  18.4 KBytes   158 Kbits/sec                  
+[  5]   3.02-4.01   sec  24.0 KBytes   199 Kbits/sec                  
+[  5]   4.01-5.03   sec  28.3 KBytes   227 Kbits/sec                  
+[  5]   5.03-6.03   sec  14.1 KBytes   115 Kbits/sec                  
+[  5]   6.03-7.02   sec  24.0 KBytes   200 Kbits/sec                  
+[  5]   7.02-8.02   sec  26.9 KBytes   220 Kbits/sec                  
+[  5]   8.02-9.00   sec  28.3 KBytes   235 Kbits/sec                  
+[  5]   9.00-10.02  sec  25.5 KBytes   204 Kbits/sec                  
+[  5]  10.02-11.00  sec  18.4 KBytes   153 Kbits/sec                  
+[  5]  11.00-12.02  sec  45.2 KBytes   366 Kbits/sec                  
+[  5]  12.02-13.07  sec  36.8 KBytes   287 Kbits/sec                  
+[  5]  13.07-14.02  sec  19.8 KBytes   171 Kbits/sec                  
+[  5]  14.02-15.02  sec  31.1 KBytes   255 Kbits/sec                  
+[  5]  15.02-16.01  sec  32.5 KBytes   269 Kbits/sec                  
+[  5]  16.01-17.01  sec  35.4 KBytes   289 Kbits/sec                  
+[  5]  17.01-18.01  sec  41.0 KBytes   335 Kbits/sec                  
+[  5]  18.01-19.00  sec  39.6 KBytes   326 Kbits/sec                  
+[  5]  19.00-20.01  sec  35.4 KBytes   288 Kbits/sec                  
+[  5]  20.01-21.01  sec  48.1 KBytes   393 Kbits/sec                  
+[  5]  21.01-22.04  sec  39.6 KBytes   316 Kbits/sec                  
+[  5]  22.04-23.00  sec  39.6 KBytes   335 Kbits/sec                  
+[  5]  23.00-24.02  sec  33.9 KBytes   275 Kbits/sec                  
+[  5]  24.02-25.01  sec  43.8 KBytes   361 Kbits/sec                  
+[  5]  25.01-26.00  sec  43.8 KBytes   361 Kbits/sec                  
+[  5]  26.00-27.01  sec  53.7 KBytes   437 Kbits/sec                  
+[  5]  27.01-28.01  sec  49.5 KBytes   407 Kbits/sec                  
+[  5]  28.01-29.04  sec  56.6 KBytes   450 Kbits/sec                  
+[  5]  29.04-30.01  sec  45.2 KBytes   381 Kbits/sec                  
+- - - - - - - - - - - - - - - - - - - - - - - - -
+[ ID] Interval           Transfer     Bitrate         Retr
+[  5]   0.00-30.66  sec  2.96 MBytes   808 Kbits/sec    0             sender
+[  5]   0.00-30.01  sec  1015 KBytes   277 Kbits/sec                  receiver
+
+iperf Done.
+DL end at t=84.2s (12:05:45)
